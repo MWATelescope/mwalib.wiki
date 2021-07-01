@@ -1,6 +1,6 @@
 # MetafitsContext / CorrelatorContext / VoltageContext
 The three main context structs are the main interface for mwalib. Use the appropriate one depending on what you want to do.
-* If you want to work with a metafits file only, then use MetafitsContext. Call it by providing the path to the metafits file and also supply the MWAVersion (see next section for details).
+* If you want to work with a metafits file only, then use MetafitsContext. Call it by providing the path to the metafits file and also supply the MWAVersion (see [MWAVersion](#mwaversion) for details).
 * If you want to work with visibilities, then use CorrelatorContext. Call it by providing the path to the metafits file and any gpubox files.
 * If you want to work with voltages, then use VoltageContext. Call it by providing the path to the metafits file and any voltage data files.
 
@@ -40,3 +40,6 @@ E.g. if a MetafitsContext had the following timestep timestamps: [0,2,4,6,8], an
 
 ## Common Good Timesteps and Coarse Channels
 * "common good" works exactly the same way as "common" except it excludes any timesteps prior to the quacktime (derived from the metafits, it specifies how many seconds the telescope data is not reliable due to receiver and beamformers changing state- we generally want to skip those seconds).
+
+# Baselines
+* A baseline is the distance between any two antennas. However, raw MWA data also contains auto-correlation data, and so the number of "baselines" presented in the data is calculated as `n/2 * (n+1)` (where `n` is the number of antennas/tiles).
