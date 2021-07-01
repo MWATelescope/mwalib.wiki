@@ -5,5 +5,6 @@ mwalib is a rust library (with an FFI / C compatible API) for low-level preproce
 * For use of mwalib in Python, please check out: [pymwalib on GitHub](https://github.com/MWATelescope/pymwalib)
 
 # Contents
+* [[Installation]]
 * [[Key Concepts]]
 * [[Usage]]
