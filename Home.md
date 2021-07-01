@@ -6,3 +6,4 @@ mwalib is a rust library (with an FFI / C compatible API) for low-level preproce
 
 # Contents
 * [[Key Concepts]]
+* [[Usage]]
