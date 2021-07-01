@@ -1,6 +1,9 @@
 # About
 mwalib is a rust library (with an FFI / C compatible API) for low-level preprocessing tools to seamlessly interact with MWA metadata, voltages and visibilities, including legacy and new MWAX formats.
 
+* Full Rust documentation can be found here: [mwalib documentation on crates.io ](https://docs.rs/mwalib)
+* For use of mwalib in Python, please check out: [pymwalib on GitHub](https://github.com/MWATelescope/pymwalib)
+
 # Key Concepts
 ## MetafitsContext / CorrelatorContext / VoltageContext
 The three main context structs are the main interface for mwalib. Use the appropriate one depending on what you want to do.
@@ -37,3 +40,5 @@ E.g. if a MetafitsContext had the following timestep timestamps: [0,2,4,6,8], an
 * As mwalib analyses the data files, it will determine the subset of timesteps and coarse channels that are 'common'. 
 * 'common' timesteps in this sense means: timesteps that are common to the all of provided coarse channels and are contiguous.
 * 'common' coarse channels in this sense means the channels common to the common timesteps. These don't need to be contiguous as it may be a "picket fence" selection of channels.
+### Common Good Timesteps and Coarse Channels
+* "common good" works exactly the same way as "common" except it excludes any timesteps prior to the quacktime (derived from the metafits, it specifies how many seconds the telescope data is not reliable due to receiver and beamformers changing state- we generally want to skip those seconds).
