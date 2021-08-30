@@ -54,7 +54,7 @@ To install on most Linux x86/64 distributions, the following would be all that i
 - Download release from mwalib [github releases](https://github.com/MWATelescope/mwalib/releases). (Where X.Y.Z is the current release version)
 
    ```bash
-   wget "https://github.com/MWATelescope/mwalib/releases/download/vX.Y.Z/libmwalib-X.Y.Z-linux_x86_64.tar.gz" -O mwalib.tar.gz
+   wget "https://github.com/MWATelescope/mwalib/releases/download/vX.Y.Z/mwalib-vX.Y.Z-linux_x86_64.tar.gz" -O mwalib.tar.gz
    ```
 
 - Untar the tarball
@@ -66,9 +66,9 @@ To install on most Linux x86/64 distributions, the following would be all that i
 
 - Install
   
-  ```bash
-  sudo cp mwalib/lib/libmwalib.* /usr/local/lib
-  sudo cp mwalib/include/libmwalib.h /usr/local/include
+  ```bash  
+  sudo cp mwalib/libmwalib.* /usr/local/lib
+  sudo cp mwalib/mwalib.h /usr/local/include
   ```
 
 - Register the library with ldconfig
