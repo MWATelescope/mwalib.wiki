@@ -1,8 +1,9 @@
 # About
-mwalib is a rust library (with an FFI / C compatible API) for low-level preprocessing tools to seamlessly interact with MWA metadata, voltages and visibilities, including legacy and new MWAX formats.
+mwalib is a rust library (with an FFI / C / Python compatible API) for low-level preprocessing tools to seamlessly interact with MWA metadata, voltages and visibilities, including legacy and new MWAX formats.
 
 * Full Rust documentation can be found here: [mwalib documentation on crates.io ](https://docs.rs/mwalib)
-* For use of mwalib in Python, please check out: [pymwalib on GitHub](https://github.com/MWATelescope/pymwalib)
+
+**NOTE:** The [pymwalib](https://github.com/MWATelescope/pymwalib) project is now deprecated as python bindings are now published from this repository and thus a separate repository/wrapper is no longer required.
 
 # Contents
 * [[Installation]]
