@@ -1,12 +1,12 @@
 # Usage via C
 
-In the `examples` directory, see `build_c_examples.sh`, `mwalib-print-context.c`, and`mwalib-sum-all-hdus.c` for examples of usage.
+In the `examples` directory, see `build_c_examples.sh` and `*.c` for examples of usage.
 
 # Usage via Python
 
-The primary Python interface to `mwalib` is [`pymwalib`](https://github.com/MWATelescope/pymwalib).
+The primary Python interface to `mwalib` is the mwalib python package which has a virtually identical API to the Rust library.
 
-There are also a couple of simple examples Python scripts here that use mwalib's ffi interface instead; see`examples/mwalib-print-obs-context.py`, and `examples/mwalib-sum-all-hdus.py`.
+There are also a couple of simple examples Python scripts here that use the mwalib python interface- see`examples/*.py`.
 
 # Usage in Rust
 
