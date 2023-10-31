@@ -6,7 +6,7 @@ mwalib is a rust library (with an FFI / C / Python compatible API) for low-level
 **NOTE:** The [pymwalib](https://github.com/MWATelescope/pymwalib) project is now deprecated as python bindings are now published from this repository and thus a separate repository/wrapper is no longer required.
 
 # Contents
-* [[Installation]]
+* Installation:
   * [[Installation: Rust Users]]
   * [[Installation: C and CPP Users]]
   * [[Installation: Python Users]]
